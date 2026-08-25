@@ -47,6 +47,7 @@
 		<label for="my-drawer-3" aria-label="close sidebar" class="drawer-overlay"></label>
 		<ul class="menu min-h-full w-80 bg-base-200 p-4">
 			<li><a href="/" class="text-lg font-semibold">Economy</a></li>
+			<li><a href="/debt" class="text-lg font-semibold">Debt</a></li>
 			<li><span class="text-lg font-semibold">Companies</span></li>
 			{#if Object.keys(companies).length == 0}
 				<li class="flex flex-row items-center justify-center gap-4">
